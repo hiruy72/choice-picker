@@ -55,4 +55,4 @@ Picksy is designed to feel like a high-end product, not just a utility tool. We 
 - **Simplicity:** One clear goal—make a choice and move on.
 
 ---
-Built with ❤️ by Antigravity.
+
